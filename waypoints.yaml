@@ -1,0 +1,31 @@
+Waypoints_Num: 3
+Waypoint_1:
+  Type: Waypoint
+  Name: 1
+  Pos_x: 0.778376
+  Pos_y: 0.527329
+  Pos_z: 0
+  Ori_x: 0
+  Ori_y: 0
+  Ori_z: -0.93732
+  Ori_w: 0.34847
+Waypoint_2:
+  Type: Waypoint
+  Name: 2
+  Pos_x: 2.22424
+  Pos_y: -1.61879
+  Pos_z: 0
+  Ori_x: 4.3593e-08
+  Ori_y: -1.86001e-08
+  Ori_z: -0.814342
+  Ori_w: -0.580386
+Waypoint_3:
+  Type: Waypoint
+  Name: 3
+  Pos_x: -3.64317
+  Pos_y: -0.68632
+  Pos_z: 0
+  Ori_x: 0
+  Ori_y: 0
+  Ori_z: -0.123039
+  Ori_w: 0.992402
