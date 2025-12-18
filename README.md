@@ -36,9 +36,7 @@ ros2 launch wpr_simulation2 slam.launch.py
 ```
 source install/setup.bash 
 ros2 run rqt_robot_steering rqt_robot_steering 
-
 or
-
 source install/setup.bash 
 ros2 run teleop_twist_keyboard teleop_twist_keyboard 
 ```
