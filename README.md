@@ -22,6 +22,7 @@ cd ~/ros2_wpr_ws
 colcon build
 ```
 4. 运行
+
 简单场景:
 ```
 source install/setup.bash 
